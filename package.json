@@ -2,6 +2,10 @@
   "name": "viptraff-landing",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24"
+  },
   "description": "Responsive VIP Traff landing page. Native JavaScript, SCSS and Webpack.",
   "scripts": {
     "dev": "webpack serve --mode development",
