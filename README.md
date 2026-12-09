@@ -1,7 +1,7 @@
 # VIP Traff
 
 Адаптивна головна сторінка з новим дизайном на основі контенту viptraff.com.
-Нативний JavaScript (ES modules), семантичний HTML, SCSS, Webpack. Без UI-фреймворків та runtime-залежностей.
+Нативний JavaScript (ES modules), семантичний HTML, SCSS, Webpack. Без UI-фреймворків та JavaScript runtime-залежностей. Шрифт Onest постачається локально через Fontsource.
 
 ## Розробка
 

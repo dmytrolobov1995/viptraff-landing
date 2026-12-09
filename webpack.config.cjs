@@ -18,6 +18,12 @@ module.exports = (_, argv) => {
     module: {
       rules: [
         { test: /\.scss$/i, use: [MiniCssExtractPlugin.loader, 'css-loader', 'sass-loader'] },
+        { test: /\.css$/i, use: [MiniCssExtractPlugin.loader, 'css-loader'] },
+        {
+          test: /\.woff2?$/i,
+          type: 'asset/resource',
+          generator: { filename: 'assets/fonts/[name].[contenthash:8][ext]' },
+        },
       ],
     },
     plugins: [

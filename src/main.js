@@ -1,3 +1,4 @@
+import '@fontsource-variable/onest';
 import './styles/main.scss';
 import { initLanguage } from './modules/language';
 import { initNavigation } from './modules/navigation';
