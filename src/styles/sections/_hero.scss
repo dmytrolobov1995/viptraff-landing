@@ -11,7 +11,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 9px;
+    font-size: 12px;
   }
   h1 {
     font-size: clamp(64px, 6.8vw, 102px);
@@ -28,7 +28,7 @@
   }
   &__description {
     max-width: 410px;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.8;
     color: $muted;
     margin-block: 28px;
@@ -38,7 +38,7 @@
     gap: 9px;
     align-items: center;
     margin-top: 22px;
-    font-size: 10px;
+    font-size: 12px;
     color: $muted;
   }
 }

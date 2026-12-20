@@ -12,6 +12,11 @@
   z-index: 10;
   background: #080c12a6;
   backdrop-filter: blur(20px);
+  flex-wrap: wrap;
+}
+
+.navigation a {
+  display: flex;
 }
 
 .brand {
@@ -63,7 +68,7 @@
 .language {
   display: flex;
   gap: 3px;
-  padding: 4px;
+  padding: 2px;
   border: 1px solid $line;
   border-radius: 100px;
   background: #ffffff03;
@@ -73,7 +78,9 @@
     color: $muted;
     border-radius: 100px;
     padding: 8px 10px;
-    font-size: 10px;
+    font-size: 12px;
+    min-width: 44px;
+    min-height: 44px;
     &[aria-pressed='true'] {
       color: $background;
       background: linear-gradient(#f3f9ff, #b8cbdc);
@@ -96,6 +103,10 @@
 }
 
 .menu-toggle {
+  display: none;
+}
+
+html:not(.has-navigation) .language {
   display: none;
 }
 

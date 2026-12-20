@@ -8,6 +8,10 @@ export function initLanguage() {
     english: element.textContent.replace(/\s+/g, ' ').trim(),
   }));
   const buttons = [...document.querySelectorAll('[data-language]')];
+  const labels = [...document.querySelectorAll('[aria-label]')].map((element) => ({
+    element,
+    english: element.getAttribute('aria-label'),
+  }));
   const englishTitle = document.title;
   const description = document.querySelector('meta[name="description"]');
   const englishDescription = description.content;
@@ -23,15 +27,9 @@ export function initLanguage() {
     buttons.forEach((button) => {
       button.setAttribute('aria-pressed', String(button.dataset.language === language));
     });
-    document
-      .querySelector('.menu-toggle')
-      .setAttribute('aria-label', translate('Toggle navigation'));
-    document
-      .querySelector('.hero__visual')
-      .setAttribute(
-        'aria-label',
-        translate('Approximately 20 percent of subscribers become spenders'),
-      );
+    labels.forEach(({ element, english }) => {
+      element.setAttribute('aria-label', translate(english));
+    });
     try {
       localStorage.setItem(storageKey, language);
     } catch {

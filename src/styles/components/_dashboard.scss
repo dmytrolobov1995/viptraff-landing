@@ -17,7 +17,7 @@
     border-bottom: 1px solid $line;
     padding: 20px;
     .brand {
-      font-size: 12px;
+      font-size: 15px;
       letter-spacing: 0;
     }
     .brand__mark {
@@ -28,7 +28,7 @@
     }
   }
   &__badge {
-    font-size: 9px;
+    font-size: 12px;
     color: $muted;
     padding: 5px 8px;
     border: 1px solid $line;
@@ -39,7 +39,7 @@
     justify-content: space-between;
     padding: 30px 25px 15px;
     .eyebrow {
-      font-size: 8px;
+      font-size: 12px;
       color: $muted;
     }
     h3 {
@@ -53,7 +53,7 @@
     grid-template-columns: repeat(4, 1fr);
     padding: 20px 25px;
     gap: 8px;
-    font-size: 9px;
+    font-size: 12px;
     color: $muted;
   }
   &__bottom {
@@ -62,7 +62,7 @@
     display: flex;
     gap: 8px;
     align-items: center;
-    font-size: 9px;
+    font-size: 12px;
     color: $muted;
     > :last-child {
       margin-left: auto;

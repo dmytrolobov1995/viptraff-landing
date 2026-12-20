@@ -2,11 +2,11 @@ export function initNavigation() {
   const toggle = document.querySelector('.menu-toggle');
   const menu = document.querySelector('#mobile-nav');
   const mobile = window.matchMedia('(max-width: 760px)');
+  document.documentElement.classList.add('has-navigation');
 
   function setOpen(open, restoreFocus = false) {
     toggle.setAttribute('aria-expanded', String(open));
     menu.hidden = !open;
-    document.body.classList.toggle('menu-open', open);
     if (restoreFocus) toggle.focus();
   }
 
@@ -18,7 +18,8 @@ export function initNavigation() {
     if (event.key === 'Escape' && !menu.hidden) setOpen(false, true);
   });
   document.addEventListener('click', (event) => {
-    if (!menu.hidden && !event.target.closest('.header')) setOpen(false);
+    if (!menu.hidden && !toggle.contains(event.target) && !menu.contains(event.target))
+      setOpen(false);
   });
   document.addEventListener('focusin', (event) => {
     if (!menu.hidden && !event.target.closest('.header')) setOpen(false);

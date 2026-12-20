@@ -23,7 +23,7 @@
 
 .visual-heading {
   .eyebrow {
-    font-size: 9px;
+    font-size: 12px;
   }
 }
 
@@ -31,7 +31,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 8px;
+  font-size: 12px;
   color: $muted;
   letter-spacing: 0.05em;
 }
@@ -39,7 +39,7 @@
 .visual-footer {
   border-top: 1px solid $line;
   padding-top: 18px;
-  font-size: 9px;
+  font-size: 12px;
   color: $muted;
   > :last-child {
     color: $blue;
@@ -102,7 +102,7 @@
   &__label {
     display: block;
     color: $muted;
-    font-size: 10px;
+    font-size: 12px;
     margin-top: 8px;
   }
   &__point {
@@ -133,7 +133,7 @@
     border: 1px solid #c5dfff42;
     padding: 11px 13px;
     border-radius: 100px;
-    font-size: 10px;
+    font-size: 12px;
     color: $blue;
     transform: rotate(-5deg);
     box-shadow:

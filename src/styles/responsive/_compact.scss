@@ -1,9 +1,92 @@
+@use '../tokens' as *;
+
+@media (max-width: 600px) {
+  .principles,
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .principle {
+    padding: 24px 0;
+    border-left: 0;
+    & + & {
+      border-top: 1px solid $line;
+    }
+    h3 {
+      margin-block: 10px 12px;
+      font-size: 24px;
+    }
+  }
+  .steps li {
+    padding: 0 0 28px 24px;
+    border-top: 0;
+    border-left: 1px solid $line;
+    &:last-child {
+      padding-bottom: 0;
+      border-color: transparent;
+    }
+    &::before {
+      top: 7px;
+      left: -4px;
+    }
+  }
+  .step-number {
+    margin: 0;
+  }
+  .steps h3 {
+    margin-block: 6px 10px;
+    font-size: 21px;
+  }
+  .contact {
+    padding: 22px 18px 26px;
+  }
+  .contact h2 {
+    margin-block: 12px 18px;
+  }
+  .contact__bottom {
+    gap: 22px;
+  }
+  .button {
+    width: 100%;
+    max-width: 360px;
+  }
+  .dashboard__top {
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+  .dashboard__summary,
+  .dashboard__metrics,
+  .chart {
+    padding-inline: 16px;
+  }
+  .dashboard__top .brand {
+    white-space: normal;
+  }
+  .hero__visual {
+    padding: 16px;
+  }
+  .orbit__tag {
+    bottom: 14px;
+  }
+  .orbit__ring {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .insights h2 {
+    font-size: clamp(28px, 8.2vw, 36px);
+  }
+  .footer {
+    gap: 14px;
+  }
+  .back-top {
+    gap: 10px;
+  }
+}
+
 @media (max-width: 380px) {
   .container {
     width: calc(100% - 32px);
-  }
-  .header {
-    padding-inline: 16px;
   }
   .header__actions {
     gap: 9px;
@@ -14,9 +97,6 @@
   }
   .brand__dot {
     display: none;
-  }
-  .hero h1 {
-    font-size: 62px;
   }
   .hero__visual {
     padding: 15px;
@@ -29,18 +109,15 @@
     width: 215px;
     height: 215px;
   }
-  .principles {
-    grid-template-columns: 1fr;
+  .metric__number {
+    font-size: 26vw;
   }
-  .principle {
-    padding-inline: 0;
-    border-left: 0;
+  .header {
+    gap: 4px;
+    padding-inline: 10px;
   }
-  .contact h2 {
-    font-size: 53px;
-  }
-  .dashboard__metrics {
-    padding-inline: 16px;
-    font-size: 8px;
+  .brand__mark {
+    width: 28px;
+    height: 30px;
   }
 }
