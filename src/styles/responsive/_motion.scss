@@ -1,4 +1,8 @@
 @media (prefers-reduced-motion: reduce) {
+  .glass-veins,
+  .glass-burst {
+    display: none;
+  }
   html {
     scroll-behavior: auto;
   }

@@ -29,6 +29,8 @@ pnpm build        # production-збірка в dist/
 - `src/styles/components/` і `src/styles/sections/` — елементи інтерфейсу та секції сторінки.
 - `src/styles/responsive/` — правила для різних ширин екрана та зменшеного руху.
 - `src/modules/navigation.js` — мобільне меню й клавіатурна взаємодія.
+- `src/modules/glass.js` — тріщини під час прокручування та розліт фрагментів кнопок.
+- `src/modules/scroll-effects.js` і `src/styles/components/_effects.scss` — одноразові анімації секцій.
 - `src/modules/language.js` — EN/RU, URL `?lang=ru`, збереження вибору.
 - `src/data/translations.json` — переклади.
 - `webpack.config.cjs` — dev server, SCSS, мініфікація, хешування асетів.
