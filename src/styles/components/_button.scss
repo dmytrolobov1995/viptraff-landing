@@ -1,0 +1,83 @@
+.button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 10px 14px 10px 28px;
+  border: 1px solid #d5e9ff6b;
+  background:
+    radial-gradient(ellipse at 15% 0%, #eef7ff55, transparent 50%),
+    radial-gradient(ellipse at 100% 100%, #537de05c, transparent 60%),
+    linear-gradient(180deg, #809bb344, #233748cc 45%, #0b1725 55%, #344e6599);
+  color: #eff7ff;
+  font-size: 13px;
+  font-weight: 550;
+  border-radius: 100px;
+  min-height: 62px;
+  box-shadow:
+    inset 0 2px 2px #ffffff73,
+    inset 0 -2px 3px #9dcaff33,
+    inset 3px 0 8px #d8edff1a,
+    0 0 0 5px #91c9ff06,
+    0 8px 24px #0008,
+    0 0 30px #8dbdff12;
+  backdrop-filter: blur(16px);
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s,
+    transform 0.25s;
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 5px;
+    border-radius: inherit;
+    border-top: 1px solid #ffffff40;
+    border-bottom: 1px solid #b6daff21;
+    pointer-events: none;
+  }
+  &::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: 23%;
+    width: 38%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e8f4ff, transparent);
+    box-shadow: 0 0 12px #b4d9ff;
+    transition: transform 0.35s;
+    pointer-events: none;
+  }
+  > span:last-child {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffffff16, #ffffff03);
+    border: 1px solid #c0dcff24;
+    font-size: 20px;
+    font-weight: 400;
+    transition: transform 0.25s;
+  }
+  &:hover {
+    transform: translateY(-2px);
+    border-color: #dceeffb3;
+    box-shadow:
+      inset 0 2px 3px #ffffff8c,
+      inset 0 -2px 5px #b0d8ff44,
+      0 0 0 5px #91c9ff09,
+      0 12px 35px #0008,
+      0 0 35px #8dbdff28;
+    &::after {
+      transform: translateX(45%);
+    }
+    > span:last-child {
+      transform: rotate(45deg);
+    }
+  }
+  &:active {
+    transform: translateY(1px) scale(0.985);
+  }
+}

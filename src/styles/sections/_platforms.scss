@@ -1,0 +1,39 @@
+@use '../tokens' as *;
+
+.platform-strip {
+  margin-top: 32px;
+  border-block: 1px solid $line;
+  .container {
+    min-height: 94px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+  }
+  .eyebrow {
+    color: $muted;
+    font-size: 9px;
+  }
+}
+
+.platform {
+  font-size: 28px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.06em;
+  color: #d7dce0;
+  &--fanvue {
+    font-style: normal;
+    letter-spacing: -0.075em;
+  }
+}
+
+.strip-plus {
+  color: #56616a;
+  font-size: 20px;
+}
+
+.strip-caption {
+  font-size: 10px;
+  color: $muted;
+}

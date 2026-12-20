@@ -1,0 +1,22 @@
+@use '../tokens' as *;
+
+.scroll-link {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 23px;
+  color: $muted;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  > :first-child {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: 1px solid $line;
+    border-radius: 50%;
+    font-size: 14px;
+  }
+}

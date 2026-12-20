@@ -1,0 +1,33 @@
+@use '../tokens' as *;
+
+.footer {
+  padding-block: 48px 28px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 25px 40px;
+  .brand {
+    font-size: 18px;
+  }
+  .brand__mark {
+    width: 27px;
+    height: 29px;
+    font-size: 18px;
+  }
+  p,
+  small,
+  .back-top {
+    font-size: 10px;
+    color: $muted;
+  }
+  small {
+    grid-column: 1 / -1;
+    border-top: 1px solid $line;
+    padding-top: 24px;
+  }
+}
+
+.back-top {
+  display: flex;
+  gap: 22px;
+}

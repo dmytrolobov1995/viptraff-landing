@@ -1,0 +1,87 @@
+@use '../tokens' as *;
+
+.dashboard {
+  border: 1px solid $line;
+  background: linear-gradient(145deg, #1b2b3dbb, #0e1622ee);
+  border-radius: 22px;
+  box-shadow:
+    inset 0 1px 0 #e1edff1a,
+    0 24px 65px #0004;
+  overflow: hidden;
+  transform: rotate(-2deg);
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid $line;
+    padding: 20px;
+    .brand {
+      font-size: 12px;
+      letter-spacing: 0;
+    }
+    .brand__mark {
+      width: 22px;
+      height: 24px;
+      font-size: 15px;
+      border-radius: 5px;
+    }
+  }
+  &__badge {
+    font-size: 9px;
+    color: $muted;
+    padding: 5px 8px;
+    border: 1px solid $line;
+    border-radius: 3px;
+  }
+  &__summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 25px 15px;
+    .eyebrow {
+      font-size: 8px;
+      color: $muted;
+    }
+    h3 {
+      font-size: 23px;
+      letter-spacing: -0.04em;
+      margin-top: 12px;
+    }
+  }
+  &__metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px 25px;
+    gap: 8px;
+    font-size: 9px;
+    color: $muted;
+  }
+  &__bottom {
+    border-top: 1px solid $line;
+    padding: 14px 20px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 9px;
+    color: $muted;
+    > :last-child {
+      margin-left: auto;
+      font-size: 16px;
+    }
+  }
+}
+
+.chart-arrow {
+  color: $blue;
+  font-size: 30px;
+}
+
+.chart {
+  padding: 0 25px;
+  background: repeating-linear-gradient(transparent 0 44px, #30373e70 44px 45px);
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}

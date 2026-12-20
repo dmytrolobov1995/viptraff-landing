@@ -1,0 +1,53 @@
+@use '../tokens' as *;
+
+.hero {
+  padding-top: 85px;
+  padding-bottom: 30px;
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  gap: 36px;
+  align-items: center;
+  &__copy > .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 9px;
+  }
+  h1 {
+    font-size: clamp(64px, 6.8vw, 102px);
+    line-height: 1.01;
+    letter-spacing: -0.06em;
+    margin-top: 32px;
+    font-weight: 350;
+    background: linear-gradient(115deg, #fff 10%, #d5e6fa 55%, #91a6c2);
+    background-clip: text;
+    color: transparent;
+    em {
+      font-weight: 600;
+    }
+  }
+  &__description {
+    max-width: 410px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: $muted;
+    margin-block: 28px;
+  }
+  &__note {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    margin-top: 22px;
+    font-size: 10px;
+    color: $muted;
+  }
+}
+
+.accent {
+  color: $blue;
+}
+
+.tiny-cross {
+  font-size: 19px;
+  color: $blue;
+}

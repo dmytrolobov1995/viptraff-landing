@@ -1,0 +1,50 @@
+@use '../tokens' as *;
+
+.metric {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  border-bottom: 1px solid $line;
+  h2 {
+    margin-block: 25px;
+    max-width: 350px;
+  }
+  &__result {
+    padding-left: 50px;
+    > p {
+      font-size: 13px;
+      line-height: 1.7;
+      max-width: 360px;
+      color: $muted;
+    }
+  }
+  &__number {
+    display: flex;
+    align-items: center;
+    font-size: 108px;
+    letter-spacing: -0.07em;
+    line-height: 1;
+    > span {
+      font-size: 52px;
+      color: $blue;
+    }
+    .metric__arrow {
+      margin-left: auto;
+      font-size: 70px;
+    }
+  }
+  &__dots {
+    display: grid;
+    grid-template-columns: repeat(25, 1fr);
+    gap: 6px;
+    margin-block: 25px;
+    span {
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #303a43;
+      &:nth-child(-n + 20) {
+        background: $blue;
+      }
+    }
+  }
+}

@@ -23,7 +23,11 @@ pnpm build        # production-збірка в dist/
 ## Структура
 
 - `src/index.html` — контент і семантична структура, доступні навіть без JS.
-- `src/styles/main.scss` — стилі, адаптивні брейкпойнти та reduced motion.
+- [AGENTS.md](AGENTS.md) — правила верстки та перевірки змін.
+- [src/styles/main.scss](src/styles/main.scss) — порядок підключення SCSS-модулів.
+- `src/styles/_tokens.scss` та `_base.scss` — палітра, базова верстка та типографіка.
+- `src/styles/components/` і `src/styles/sections/` — елементи інтерфейсу та секції сторінки.
+- `src/styles/responsive/` — правила для різних ширин екрана та зменшеного руху.
 - `src/modules/navigation.js` — мобільне меню й клавіатурна взаємодія.
 - `src/modules/language.js` — EN/RU, URL `?lang=ru`, збереження вибору.
 - `src/data/translations.json` — переклади.

@@ -1,0 +1,14 @@
+@use '../tokens' as *;
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.section-index {
+  color: $muted;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+}

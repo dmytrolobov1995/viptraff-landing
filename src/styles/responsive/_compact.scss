@@ -1,0 +1,46 @@
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+  .header {
+    padding-inline: 16px;
+  }
+  .header__actions {
+    gap: 9px;
+  }
+  .brand {
+    font-size: 17px;
+    gap: 7px;
+  }
+  .brand__dot {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 62px;
+  }
+  .hero__visual {
+    padding: 15px;
+  }
+  .orbit__ring--outer {
+    width: 260px;
+    height: 260px;
+  }
+  .orbit__ring--inner {
+    width: 215px;
+    height: 215px;
+  }
+  .principles {
+    grid-template-columns: 1fr;
+  }
+  .principle {
+    padding-inline: 0;
+    border-left: 0;
+  }
+  .contact h2 {
+    font-size: 53px;
+  }
+  .dashboard__metrics {
+    padding-inline: 16px;
+    font-size: 8px;
+  }
+}
